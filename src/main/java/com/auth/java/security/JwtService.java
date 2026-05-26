@@ -50,7 +50,7 @@ public class JwtService {
         return parseClaims(token).getSubject();
     }
 
-    public boolean isValis (String token, UserDetails user) {
+    public boolean isValid (String token, UserDetails user) {
         return extractUsername(token).equals(user.getUsername()) && !isExpired(token);
     }
 
